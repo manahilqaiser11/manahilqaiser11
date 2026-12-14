@@ -16,7 +16,7 @@ Software Engineering student at CUST, Islamabad** (graduating 2028), focused on 
 
 
 ## 🧰 Tech
--Python , C++, Java
+- Python , C++, Java
 
 ## 📫 Reach me
 
