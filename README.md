@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Manahil 👋
 
-<!--
-**manahilqaiser11/manahilqaiser11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at CUST, Islamabad** (graduating 2028), focused on security.
 
-Here are some ideas to get you started:
+## 🔐 What I'm into
+- Cybersecurity & malware analysis / reverse engineering
+- Network security
+- Embedded systems
+- Software supply chain security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Projects
+- **AI-Powered Bid & Proposal Response Engine**: built for CUST Hackathon 2025
+- 
+## 🌱 Currently
+- Building depth in malware analysis and reverse engineering
+
+
+## 🧰 Tech
+-Python , C++, Java
+
+## 📫 Reach me
+
+- Email: manahilqaiser320@gmail.com
